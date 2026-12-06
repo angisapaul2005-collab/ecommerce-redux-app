@@ -3,3 +3,6 @@ dist/
 .vercel/
 .env*
 coverage/
+.tmp-edge-*/
+dev-server*.log
+preview-server*.log
