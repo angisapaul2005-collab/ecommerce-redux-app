@@ -5,8 +5,8 @@ A responsive demo e-commerce application built with React, Material UI, and Redu
 ## Run
 
 ```powershell
-npm install
-npm run dev
+npm.cmd install
+npm.cmd run dev
 ```
 
 ## Features
@@ -24,8 +24,8 @@ npm run dev
 ## Scripts
 
 ```powershell
-npm run test
-npm run build
+npm.cmd run test
+npm.cmd run build
 ```
 
 The login and checkout are simulated. Use any valid email and a password with at least four characters.
